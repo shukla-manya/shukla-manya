@@ -28,21 +28,19 @@
 
 ## <img src="https://media.githubusercontent.com/media/microsoft/fluentui-emoji/main/assets/Robot/3D/robot_3d.png" width="28"/> `whoami`
 
-```ts
-const manya = {
-  role:        ["Full Stack Developer", "App Developer", "Team Lead"],
-  education:   "B.Tech CSE @ Jawaharlal Nehru University (2023 – 2027)",
-  milestone:   "GATE 2026 (CSE) Qualified 🎯",
-  community:   "GDG Women Techmaster on Campus, JNU",
-  stack:       ["MERN", "Next.js", "TypeScript", "React Native", "Three.js"],
-  superpower:  "Turning ideas into fast, scalable, real-time products",
-  exploring:   ["Machine Learning", "AI-integrated apps", "System Design"],
-  dsa:         "400+ problems solved across platforms (C++)",
-  motto:       "Code. Optimize. Scale. Repeat.",
-};
-```
+<table>
+<tr><td>👩‍💻 <b>Role</b></td><td>Full Stack Web Developer @ <b>Kosi Naturals</b> · App Developer · Former Team Lead</td></tr>
+<tr><td>🎓 <b>Education</b></td><td>B.Tech CSE @ Jawaharlal Nehru University (2023 – 2027)</td></tr>
+<tr><td>🎯 <b>Milestone</b></td><td>GATE 2026 (CSE) Qualified</td></tr>
+<tr><td>💜 <b>Community</b></td><td>GDG Women Techmaster on Campus, JNU</td></tr>
+<tr><td>⚙️ <b>Stack</b></td><td>MERN · Next.js · TypeScript · React Native · Three.js</td></tr>
+<tr><td>⚡ <b>Superpower</b></td><td>Turning ideas into fast, scalable, real-time products</td></tr>
+<tr><td>🤖 <b>Exploring</b></td><td>Machine Learning · AI-integrated apps · System Design</td></tr>
+<tr><td>🧠 <b>DSA</b></td><td>400+ problems solved across platforms (C++)</td></tr>
+<tr><td>💫 <b>Motto</b></td><td><i>Code. Optimize. Scale. Repeat.</i></td></tr>
+</table>
 
-I'm a passionate **Full Stack & App Developer** who loves owning the whole lifecycle, from designing intuitive, animated interfaces to architecting secure, real-time backends. I've shipped **production-level platforms** for shipping, healthcare, ed-tech, agri-tech and e-commerce clients, and I enjoy leading teams that build them.
+I'm a passionate **Full Stack & App Developer** who loves owning the whole lifecycle, from designing intuitive, animated interfaces to architecting secure, real-time backends. I've shipped **production-level platforms** for shipping, healthcare, ed-tech, agri-tech, e-commerce and consumer-appliance clients, and I'm currently building for **Kosi Naturals** as a Full Stack Web Developer.
 
 ---
 
@@ -50,7 +48,9 @@ I'm a passionate **Full Stack & App Developer** who loves owning the whole lifec
 
 | 🏢 Company | 💼 Role | 🗓️ Period | ⚡ Highlights |
 |:--|:--|:--|:--|
-| **Kosi Naturals** | Full Stack Developer · Remote | Jan 2026 – Feb 2026 | Website for bulk product enquiries, showcasing a farm-to-market supply chain for a regional agri brand |
+| **Kosi Naturals** 🟢 | Full Stack Web Developer | Sep 2026 – Present | Building the web platform for a regional agri brand: bulk product enquiries and a farm-to-market supply-chain showcase |
+| **Moon Air Coolers** | Full Stack Web Developer | Aug 2026 | Full stack web development for an air-cooler brand |
+| **Freelance** | Full Stack Web Developer | Apr 2026 – Jul 2026 | Designed, built and deployed full stack web projects for independent clients |
 | **CODYSSEY** | Team Lead – Tech & Operations · Remote | Nov 2025 – Jan 2026 | Led the **Naukri project** (tech execution, ops, cross-team coordination) and a **3-panel system** (architecture, workflows, delivery) |
 | **Shiplee.ai** | Full Stack Developer · Remote | Sep 2025 – Nov 2025 | Migrated a legacy **PHP stack → MERN**, built a modern Admin Panel, and added **WebSockets** for real-time shipment tracking |
 | **Baby Code** | Full Stack Developer · Remote | Oct 2025 – Nov 2025 | Delivered **2–3 animated, performance-optimized UI variants per day** for IELTS platforms on existing auth & course modules |
